@@ -1,6 +1,8 @@
-# Junction
+# Junction Black Eclipse
 
-Live TV, movies, shows and sports in one app for Android TV (NVIDIA Shield, Google TV, Fire TV).
+Live TV, movies, shows and sports in one app for Android TV (NVIDIA Shield, Google TV, Fire TV). New in 0.4.0: the black-and-gold Black Eclipse edition.
+
+Works on Android TV 7.1 and newer, including Fire TV devices on Fire OS 6, 7 and 8 (32-bit and 64-bit). It installs as its own app, "JUNCTION BLACK ECLIPSE", next to any older Junction.
 
 ## Downloader code: 2409244
 
